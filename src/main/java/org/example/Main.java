@@ -15,7 +15,7 @@ public class Main {
             System.out.flush();
         }
 
-        System.out.println(" Test ended");
+        System.out.println("Test ended");
 
     }
 }
